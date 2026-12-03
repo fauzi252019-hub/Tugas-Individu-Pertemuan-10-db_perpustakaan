@@ -1,0 +1,25 @@
+<?php
+
+
+
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Login</title>
+</head>
+<body>
+    <form action="proses_login.php" method="POST">
+        <h1>Login Perpustakaan</h1>
+        <label username for="username">Username:</label><br>
+        <input type="text" id="username" name="username" maxlength="50" required autofocus><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" maxlength="100" required><br><br>
+
+        <button type="submit" value="Login">Login</button>
+    </form>
+</body>
+</html>
